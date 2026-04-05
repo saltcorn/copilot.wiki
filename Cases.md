@@ -12,8 +12,18 @@
 
 ## ERP for a law firm
 
-* Description: a system for a law firm to track hours billed to clients
-* Audience: employees of the law firm. 
+* Description: an ERP system for a law firm to track hours billed to clients
+* Audience: employees of the law firm. Business clients should also have a login where they can track in real-time the billable hours they will be charged for
+* Core features:
+    * a list of lawyers with each with an hourly rate
+    * A list of clients
+    * Each client has a list of projects
+    * A project can have multiple laywers assigned to it
+    * Each lawyer can see the cases he or she is assigned to and add billable hours with a specific date, number of hours, short description of the work done
+    * an invoice can be issued at any time with the press of a button. it should be emailed to the client contact, and contain all the billable hours logged on all the client's project since the last invoice was issued
+    * The client can log in and see their invoices and the billable hours that have not yet been invoices across all their projects.
+
+* Out of scope: the public web site of the law firm or any other marketing functionality
 
 ## CRM for a bicycle rental company
 
