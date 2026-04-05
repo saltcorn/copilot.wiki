@@ -24,6 +24,7 @@
     * The client can log in and see their invoices and the billable hours that have not yet been invoices across all their projects.
 
 * Out of scope: the public web site of the law firm or any other marketing functionality
+* Visual style: admin dashboard 
 
 ## CRM for a bicycle rental company
 
