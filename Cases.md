@@ -12,6 +12,9 @@
 
 ## ERP for a law firm
 
+* Description: a system for a law firm to track hours billed to clients
+* Audience: employees of the law firm. 
+
 ## CRM for a bicycle rental company
 
 ## An application managing a small credit union
