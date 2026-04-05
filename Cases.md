@@ -1,3 +1,5 @@
+The AppConstructor should be able to run all these cases 
+
 ## Expedition planner
 
 * Description: A to-do list for people going away on expeditions.
@@ -28,4 +30,8 @@
 
 ## CRM for a bicycle rental company
 
+TODO
+
 ## An application managing a small credit union
+
+TODO
