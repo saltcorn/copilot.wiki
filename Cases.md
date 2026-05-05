@@ -35,3 +35,17 @@ TODO
 ## An application managing a small credit union
 
 TODO
+
+## A school portal
+
+- teacher, student and parent logins
+- Classes ("English 8A") and forms ("8A")
+- teachers can assign homework, students can submit it
+- teachers can award grades and write report per class
+- parents can see grades and reports
+- attendance: teachers mark present for form in the morning
+- parents can fill in sick notes on the morning
+- parents can make authorized absence requests which can be approved or denied
+- parents can see unauthorized absenses
+
+out of scope: timetable (we could add this later with guiding the agent to research relevant NPM packages e.g. https://www.npmjs.com/package/@besrabasant/schedulejs)
