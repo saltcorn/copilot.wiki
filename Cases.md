@@ -28,14 +28,6 @@ The AppConstructor should be able to run all these cases
 * Out of scope: the public web site of the law firm or any other marketing functionality
 * Visual style: admin dashboard 
 
-## CRM for a bicycle rental company
-
-TODO
-
-## An application managing a small credit union
-
-TODO
-
 ## A school portal
 
 - teacher, student and parent logins
@@ -49,3 +41,21 @@ TODO
 - parents can see unauthorized absenses
 
 out of scope: timetable (we could add this later with guiding the agent to research relevant NPM packages e.g. https://www.npmjs.com/package/@besrabasant/schedulejs)
+
+## Human resources application
+
+Core HR / HRIS
+
+- Centralized employee master data (personal info, employment history, documents)
+- Organizational management (org charts, reporting hierarchies, cost centers, positions vs. people)
+- Position and job architecture (job families, levels, grades, job descriptions)
+- Employee lifecycle workflows (hires, transfers, promotions, terminations) with approval routing
+
+## CRM for a bicycle rental company
+
+TODO
+
+## An application managing a small credit union
+
+TODO
+
